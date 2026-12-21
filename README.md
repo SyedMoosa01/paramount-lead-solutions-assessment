@@ -146,4 +146,6 @@ I built this solution entirely using Python and Playwright, as a non-LLM approac
 
 Introducing a lightweight LLM fallback could significantly improve accuracy on unfamiliar websites. Playwright would continue handling the primary workflow, with the LLM assisting only when deterministic methods fail.
 
-By sending only relevant page elements instead of entire webpages, token usage could remain minimal. The target inference cost would be approximately $5-$10 per 10,000 websites, subject to benchmarking.
+By sending only relevant page elements instead of entire webpages, token usage could remain minimal. The target inference cost would be approximately $5–$10 per 10,000 websites, subject to benchmarking.
+
+Beyond improving accuracy, incorporating AI where it genuinely adds value would also strengthen the product's positioning in stakeholder discussions, client presentations, and marketing efforts!
